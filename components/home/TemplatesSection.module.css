@@ -1,0 +1,434 @@
+
+.templatesSection {
+  position: relative;
+  padding: 100px 20px 90px;
+  background:
+    radial-gradient(circle at 50% 55%, rgba(241,109,9,.055), transparent 48%),
+    #fffaf6;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.sectionHeading {
+  max-width: 760px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 9px 17px;
+  color: #f16d09;
+  background: #fff0e4;
+  border: 1px solid #ffdfc5;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.sectionHeading h2 {
+  margin: 0 0 16px;
+  color: #172033;
+  font-size: clamp(32px, 4vw, 45px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1.4px;
+}
+
+.sectionHeading h2 span {
+  color: #f16d09;
+}
+
+.sectionHeading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #687386;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* CAROUSEL */
+
+.carouselWrapper {
+  position: relative;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 65px;
+}
+
+.carouselStage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 450px;
+}
+
+.previewCard {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 31%;
+  height: 310px;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e9e9e9;
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(23,32,51,.07);
+  overflow: hidden;
+  cursor: pointer;
+  opacity: .55;
+  transition: transform .35s ease, opacity .35s ease;
+}
+
+.previewCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.leftPreview {
+  left: 0;
+  transform: scale(.84);
+}
+
+.rightPreview {
+  right: 0;
+  transform: scale(.84);
+}
+
+.leftPreview:hover {
+  opacity: .85;
+  transform: scale(.89);
+}
+
+.rightPreview:hover {
+  opacity: .85;
+  transform: scale(.89);
+}
+
+/* ACTIVE TEMPLATE */
+
+.activePreview {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: 66%;
+  max-width: 750px;
+  animation: templateFade .35s ease;
+}
+
+.mainImage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 360px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e9e9e9;
+  border-radius: 14px;
+  box-shadow: 0 22px 55px rgba(23,32,51,.12);
+}
+
+.mainImage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 340px;
+  object-fit: contain;
+}
+
+.templateInfo {
+  margin-top: 22px;
+  text-align: center;
+}
+
+.templateCount {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #f16d09;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.templateInfo h3 {
+  margin: 0 0 7px;
+  color: #172033;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.templateInfo p {
+  margin: 0;
+  color: #687386;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ARROWS */
+
+.arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  color: #f16d09;
+  background: #ffffff;
+  border: 1px solid #f1e4d9;
+  border-radius: 50%;
+  box-shadow: 0 6px 20px rgba(23,32,51,.1);
+  font-size: 23px;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease,
+    transform .2s ease;
+}
+
+.arrow:hover {
+  color: #ffffff;
+  background: #f16d09;
+  transform: scale(1.08);
+}
+
+.previousArrow {
+  left: 0;
+}
+
+.nextArrow {
+  right: 0;
+}
+
+/* DOTS */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  margin: 30px 0 0;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  background: #d7d7d7;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: width .25s ease, background .25s ease;
+}
+
+.activeDot {
+  width: 27px;
+  background: #f16d09;
+  border-radius: 20px;
+}
+
+/* CTA */
+
+.bottomAction {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.downloadButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 54px;
+  padding: 15px 28px;
+  color: #ffffff;
+  background: #f16d09;
+  border: 1px solid #f16d09;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(241,109,9,.18);
+  transition: background .2s ease, transform .2s ease;
+}
+
+.downloadButton:hover {
+  color: #ffffff;
+  background: #d95f06;
+  transform: translateY(-3px);
+}
+
+.downloadButton span {
+  font-size: 19px;
+}
+
+.bottomAction p {
+  margin: 13px 0 0;
+  color: #687386;
+  font-size: 13px;
+}
+
+/* ANIMATION */
+
+@keyframes templateFade {
+  from {
+    opacity: .5;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+  .templatesSection {
+    padding: 75px 18px;
+  }
+
+  .carouselWrapper {
+    padding: 0 50px;
+  }
+
+  .carouselStage {
+    min-height: 380px;
+  }
+
+  .previewCard {
+    height: 245px;
+    padding: 10px;
+  }
+
+  .activePreview {
+    width: 76%;
+  }
+
+  .mainImage {
+    min-height: 290px;
+    padding: 18px;
+  }
+
+  .mainImage img {
+    max-height: 260px;
+  }
+
+  .arrow {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .templatesSection {
+    padding: 65px 16px;
+  }
+
+  .sectionHeading {
+    margin-bottom: 35px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 30px;
+    letter-spacing: -.8px;
+  }
+
+  .sectionHeading p {
+    font-size: 14px;
+  }
+
+  .carouselWrapper {
+    padding: 0 34px;
+  }
+
+  .carouselStage {
+    min-height: 0;
+  }
+
+  .previewCard {
+    display: none;
+  }
+
+  .activePreview {
+    width: 100%;
+  }
+
+  .mainImage {
+    min-height: 220px;
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  .mainImage img {
+    max-height: 220px;
+  }
+
+  .templateInfo {
+    margin-top: 17px;
+  }
+
+  .templateInfo h3 {
+    font-size: 19px;
+  }
+
+  .templateInfo p {
+    font-size: 13px;
+  }
+
+  .arrow {
+    top: 37%;
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+  }
+
+  .previousArrow {
+    left: -4px;
+  }
+
+  .nextArrow {
+    right: -4px;
+  }
+
+  .pagination {
+    gap: 9px;
+    margin-top: 23px;
+  }
+
+  .bottomAction {
+    margin-top: 27px;
+  }
+
+  .downloadButton {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .previewCard,
+  .activePreview,
+  .arrow,
+  .dot,
+  .downloadButton {
+    animation: none;
+    transition: none;
+  }
+}
