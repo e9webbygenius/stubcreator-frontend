@@ -1,0 +1,249 @@
+
+.whySection {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.sectionHeading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 9px 17px;
+  color: #f16d09;
+  background: #fff0e4;
+  border: 1px solid #ffdfc5;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.sectionHeading h2 {
+  margin: 0 0 17px;
+  color: #172033;
+  font-size: clamp(32px, 4vw, 44px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1.4px;
+}
+
+.sectionHeading h2 span {
+  color: #f16d09;
+}
+
+.sectionHeading p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #687386;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* FEATURE GRID */
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+}
+
+.featureCard {
+  position: relative;
+  min-height: 235px;
+  padding: 30px 27px;
+  background: #ffffff;
+  border: 1px solid #edf0f3;
+  border-radius: 15px;
+  box-shadow: 0 8px 28px rgba(23, 32, 51, 0.035);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-6px);
+  border-color: #ffd9c1;
+  box-shadow: 0 17px 38px rgba(23, 32, 51, 0.08);
+}
+
+/* ICON */
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 23px;
+  color: #f16d09;
+  background: #fff0e4;
+  border: 1px solid #ffe2cd;
+  border-radius: 13px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.featureCard:hover .iconWrapper {
+  color: #ffffff;
+  background: #f16d09;
+}
+
+.featureNumber {
+  position: absolute;
+  top: 31px;
+  right: 26px;
+  color: #e9edf1;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.featureCard h3 {
+  margin: 0 0 11px;
+  color: #172033;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.featureCard p {
+  margin: 0;
+  color: #687386;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* BOTTOM CTA */
+
+.bottomAction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 45px;
+  padding: 30px 35px;
+  background: #fff7f0;
+  border: 1px solid #ffeadb;
+  border-radius: 15px;
+}
+
+.bottomAction h3 {
+  margin: 0 0 7px;
+  color: #172033;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.bottomAction p {
+  margin: 0;
+  color: #687386;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 12px;
+  min-height: 52px;
+  padding: 14px 23px;
+  color: #ffffff;
+  background: #f16d09;
+  border: 1px solid #f16d09;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ctaButton:hover {
+  color: #ffffff;
+  background: #d95f06;
+  transform: translateY(-2px);
+}
+
+.ctaButton span {
+  font-size: 19px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .featuresGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featureCard {
+    min-height: 220px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .whySection {
+    padding: 65px 16px;
+  }
+
+  .sectionHeading {
+    margin-bottom: 35px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 30px;
+    letter-spacing: -0.8px;
+  }
+
+  .sectionHeading p {
+    font-size: 14px;
+  }
+
+  .featuresGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .featureCard {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .featureCard h3 {
+    font-size: 17px;
+  }
+
+  .bottomAction {
+    align-items: stretch;
+    flex-direction: column;
+    margin-top: 30px;
+    padding: 25px 21px;
+  }
+
+  .bottomAction h3 {
+    font-size: 19px;
+  }
+
+  .ctaButton {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .featureCard,
+  .iconWrapper,
+  .ctaButton {
+    transition: none;
+  }
+}

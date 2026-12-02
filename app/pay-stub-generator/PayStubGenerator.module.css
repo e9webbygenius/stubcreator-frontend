@@ -1,0 +1,126 @@
+.generatorPage {
+  --orange: #f16d09;
+  width: 100%;
+  min-height: 100vh;
+  padding: 0 0 64px;
+  color: #171717;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.progressWrap { position: relative; width: min(100%, 1120px); height: 174px; margin: 0 auto 20px; padding: 22px 30px 0; }
+.progressLine { position: absolute; top: 47px; left: 7.5%; right: 7.5%; height: 4px; background: #dedede; }
+.progressLine::before { content: ""; display: block; width: 68%; height: 100%; background: var(--orange); }
+.progressSteps { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); height: 100%; }
+.progressStep { display: flex; flex-direction: column; align-items: center; text-align: center; color: var(--orange); gap: 8px; }
+.stepIcon { z-index: 1; display: grid; place-items: center; width: 50px; height: 50px; border: 2px solid var(--orange); border-radius: 50%; background: #fff; color: var(--orange); font-size: 27px; font-weight: 700; }
+.currentStep .stepIcon { width: 52px; height: 52px; color: #fff; background: var(--orange); }
+.progressStep strong { font-size: 20px; line-height: 1.18; font-weight: 700; }
+.generatorContainer { width: min(100% - 40px, 1180px); margin: 0 auto; }
+.guideLink { display: inline-block; margin: 2px 0 5px 7px; color: #3766b1; text-decoration: underline; font-size: 14px; font-weight: 700; }
+.settingsCard { padding: 20px 20px 18px; border: 2px solid #d8e9e8; border-radius: 15px; box-shadow: 0 5px 12px rgba(0,0,0,.12); }
+.settingsGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 14px 30px; }
+.floatingField { position: relative; display: block; min-width: 0; }
+.floatingField > span { position: absolute; z-index: 1; top: -7px; left: 10px; padding: 0 5px; color: #626262; background: #fff; font-size: 10px; line-height: 1.2; }
+.floatingField > span b { color: #c92b2b; }
+.floatingField input, .floatingField select { display: block; width: 100%; height: 39px; padding: 0 13px; border: 2px solid #d1d3d4; border-radius: 6px; outline: none; background: #fff; color: #555; font: 14px Arial, sans-serif; }
+.floatingField input:focus, .floatingField select:focus { border-color: var(--orange); }
+.payTypeCell { display: flex; align-items: center; }
+.payTypeSwitch { display: inline-flex; height: 39px; border: 1px solid #111; border-radius: 6px; overflow: hidden; }
+.payTypeSwitch button { min-width: 84px; padding: 0 16px; border: 0; background: #fff; color: #111; font-size: 14px; font-weight: 700; cursor: pointer; }
+.payTypeSwitch .selectedPayType { color: #fff; background: #050505; }
+.logoUpload { display: flex; align-items: center; justify-content: center; min-height: 39px; padding: 0 12px; overflow: hidden; background: #050505; color: #fff; font-size: 14px; font-weight: 700; cursor: pointer; }
+.logoUpload input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.logoUpload span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.optionsRow { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px 12px; align-items: center; }
+.checkOption { display: flex; align-items: center; gap: 6px; min-width: 0; color: #111; font-size: 13px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+.checkOption input { width: 24px; height: 24px; flex: 0 0 24px; margin: 0; accent-color: var(--orange); }
+.savedSelect { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.savedSelect > .floatingField { flex: 1; }
+.savedSelect > button { width: 39px; height: 39px; flex: 0 0 39px; border: 0; border-radius: 6px; color: #fff; background: #050505; font-size: 25px; line-height: 1; cursor: pointer; }
+.stubSection { margin-top: 13px; }
+.companyInputs { display: flex; width: 36%; min-width: 290px; flex-direction: column; gap: 7px; }
+.companyInputs input, .employeeAddressFields input { width: 100%; height: 25px; padding: 2px 10px; border: 1px solid #c8c8c8; border-radius: 0; background: #f9f9f9; color: #444; font: 14px Arial, sans-serif; }
+.earningsTitle { margin: -20px 0 8px auto; color: #050505; text-align: right; font-size: 23px; font-weight: 900; }
+.stubPaper { width: 100%; border: 1px solid #444; background: #fff; color: #111; }
+.stubTopHead, .stubIdentityRow { display: grid; grid-template-columns: 36% 14% 13% 22% 15%; }
+.stubTopHead { min-height: 34px; background: #d4d4d4; border-bottom: 1px solid #555; text-align: center; font-size: 13px; font-weight: 800; }
+.stubTopHead > div { display: flex; align-items: center; justify-content: center; gap: 5px; padding: 4px; border-right: 1px solid #555; }
+.stubTopHead > div:last-child { border-right: 0; }
+.stubTopHead input { width: 65px; height: 23px; border: 1px solid #ccc; padding: 2px 4px; }
+.stubIdentityRow { min-height: 92px; border-bottom: 1px solid #555; }
+.stubIdentityRow > div { display: flex; flex-direction: column; justify-content: center; gap: 5px; min-width: 0; padding: 5px 7px; border-right: 1px solid #555; }
+.stubIdentityRow > div:last-child { border-right: 0; }
+.employeeAddressFields input { height: 25px; }
+.stubIdentityRow > div > input, .periodInputs input { width: 100%; min-width: 0; height: 25px; padding: 2px 5px; border: 1px solid #d0d0d0; background: #f8f8f8; color: #555; font: 13px Arial, sans-serif; }
+.stubIdentityRow .ssnInput { text-align: center; }
+.periodInputs { display: flex; align-items: center; gap: 3px; }
+.periodInputs span { font-size: 11px; }
+.stubTableHeader { display: grid; grid-template-columns: 1.1fr .7fr .7fr 1fr 1.5fr .8fr .9fr; min-height: 27px; align-items: center; background: #d4d4d4; border-bottom: 1px solid #555; text-align: center; font-size: 12px; font-weight: 800; }
+.stubBody { display: grid; grid-template-columns: 1fr 1fr; min-height: 295px; }
+.incomeSide, .deductionsSide { position: relative; min-width: 0; padding: 17px 10px; overflow: hidden; }
+.incomeSide { border-right: 1px solid #555; }
+.incomeLine { position: relative; z-index: 1; display: grid; grid-template-columns: 1.4fr .7fr .7fr .8fr; align-items: center; gap: 8px; font-size: 12px; }
+.incomeLine strong { white-space: nowrap; }
+.incomeLine input { width: 100%; min-width: 0; height: 25px; padding: 2px 5px; border: 1px solid #d0d0d0; border-radius: 0; background: #f8f8f8; font: 12px Arial, sans-serif; }
+.incomeLine > span { text-align: right; }
+.watermark { position: absolute; top: 42%; left: 50%; transform: translate(-50%, -50%); color: rgba(241,109,9,.09); font-size: clamp(26px, 4vw, 56px); font-weight: 900; white-space: nowrap; pointer-events: none; }
+.watermarkNote { position: absolute; right: 12px; bottom: 5px; margin: 0; color: rgba(241,109,9,.10); font-size: 16px; font-weight: 800; text-align: center; }
+.deductionsSide { display: flex; flex-direction: column; gap: 12px; }
+.statutoryHeading { margin-bottom: 2px; font-size: 12px; }
+.taxLine { display: grid; grid-template-columns: minmax(0, 1.6fr) .8fr .8fr; gap: 7px; align-items: center; font-size: 12px; }
+.taxLine b { text-align: right; }
+.deductionsSide .watermarkNote { left: 8px; right: 8px; }
+.stubTotalsHead, .stubTotalsValues { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); text-align: center; }
+.stubTotalsHead { min-height: 27px; align-items: center; background: #d4d4d4; border-top: 1px solid #555; border-bottom: 1px solid #555; font-size: 12px; font-weight: 800; }
+.stubTotalsValues { min-height: 48px; align-items: center; font-size: 13px; }
+.previewCheckout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 28px; align-items: center; margin-top: 18px; padding: 16px 9%; border: 2px solid #d8e9e8; border-radius: 15px; box-shadow: 0 5px 12px rgba(0,0,0,.12); }
+.stubCountField { display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.stubCountField select { width: 90px; height: 43px; padding: 0 10px; border: 2px solid #d1d3d4; border-radius: 5px; background: #fff; color: #555; font-size: 14px; }
+.emailButtonRow { display: flex; align-items: stretch; height: 43px; }
+.emailButtonRow input { flex: 1; min-width: 0; padding: 0 12px; border: 2px solid #d1d3d4; border-right: 0; border-radius: 6px 0 0 6px; font: 14px Arial, sans-serif; }
+.emailButtonRow button { min-width: 100px; padding: 0 17px; border: 0; border-radius: 6px; background: #050505; color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; }
+.emailPreviewField > strong { display: block; margin-top: 10px; font-size: 13px; line-height: 1.5; }
+.notice { margin: 8px 0 0; color: #a33a12; font-size: 12px; line-height: 1.5; }
+.disclaimer { max-width: 850px; margin: 20px auto 0; color: #777; text-align: center; font-size: 11px; line-height: 1.6; }
+
+@media (max-width: 900px) {
+  .progressWrap { height: 155px; }
+  .settingsGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+  .optionsRow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stubTopHead, .stubIdentityRow { grid-template-columns: 32% 12% 16% 24% 16%; }
+  .stubTopHead { font-size: 10px; }
+  .stubTableHeader { font-size: 10px; }
+  .stubBody { min-height: 260px; }
+  .incomeLine { grid-template-columns: 1.2fr .7fr .7fr .8fr; gap: 4px; font-size: 10px; }
+  .taxLine { font-size: 10px; }
+  .previewCheckout { padding-left: 5%; padding-right: 5%; }
+}
+
+@media (max-width: 600px) {
+  .generatorPage { padding-bottom: 35px; }
+  .progressWrap { height: 132px; margin-bottom: 12px; padding: 18px 8px 0; }
+  .progressLine { top: 40px; left: 9%; right: 9%; }
+  .stepIcon, .currentStep .stepIcon { width: 43px; height: 43px; font-size: 22px; }
+  .progressStep strong { font-size: 13px; }
+  .generatorContainer { width: calc(100% - 24px); }
+  .settingsCard { padding: 15px 12px; }
+  .settingsGrid { grid-template-columns: 1fr 1fr; gap: 17px 12px; }
+  .floatingField input, .floatingField select { height: 38px; padding: 0 8px; font-size: 12px; }
+  .payTypeSwitch button { min-width: 65px; padding: 0 9px; font-size: 12px; }
+  .logoUpload { font-size: 12px; }
+  .optionsRow { grid-template-columns: 1fr 1fr; gap: 13px 7px; }
+  .checkOption { white-space: normal; font-size: 11px; }
+  .checkOption input { width: 20px; height: 20px; flex-basis: 20px; }
+  .savedSelect { gap: 5px; }
+  .savedSelect > button { width: 34px; flex-basis: 34px; height: 38px; }
+  .companyInputs { width: 100%; min-width: 0; }
+  .earningsTitle { margin: 15px 0 8px; font-size: 18px; }
+  .stubPaper { overflow-x: auto; }
+  .stubTopHead, .stubIdentityRow, .stubTableHeader, .stubBody, .stubTotalsHead, .stubTotalsValues { min-width: 760px; }
+  .stubBody { min-height: 245px; }
+  .previewCheckout { grid-template-columns: 1fr; gap: 18px; padding: 18px 15px; }
+  .stubCountField select { width: 100%; }
+  .emailPreviewField > strong { font-size: 12px; }
+  .desktopBreak { display: none; }
+}

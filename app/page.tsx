@@ -4,6 +4,11 @@ import HeroSection from "@/components/home/HeroSection";
 import PricingSection from "@/components/home/PricingSection";
 import HowItWorks from "@/components/home/HowItWorks";
 import TemplatesSection from "@/components/home/TemplatesSection";
+import WhyChooseUs from "@/components/home/WhyChooseUs";
+import CustomerReviews from "@/components/home/CustomerReviews";
+import AppSection from "@/components/home/AppSection";
+import FAQSection from "@/components/home/FAQSection";
+import LatestBlogs from "@/components/home/LatestBlogs";
 
 export const metadata: Metadata = {
   title: "Pay Stub Generator – Create Pay Stubs Online",
@@ -17,10 +22,15 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main>
-      <HeroSection />
-      <PricingSection />
-	  <HowItWorks />
-	  <TemplatesSection />
+		<HeroSection />
+		<PricingSection />
+		<HowItWorks />
+		<TemplatesSection />
+		<WhyChooseUs />
+		<CustomerReviews />
+		<AppSection />
+		<FAQSection />
+		<LatestBlogs />
     </main>
   );
 }

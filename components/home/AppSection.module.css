@@ -1,0 +1,257 @@
+
+.appSection {
+  position: relative;
+  overflow: hidden;
+  padding: 90px 24px;
+  background: #fff7f1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+/* Left content */
+
+.content {
+  max-width: 540px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 16px;
+  margin-bottom: 22px;
+  border-radius: 30px;
+  background: #ffeadb;
+  color: #e65e00;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.heading {
+  margin: 0 0 22px;
+  color: #172033;
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.heading span {
+  display: block;
+  color: #f16d09;
+}
+
+.description {
+  margin: 0 0 28px;
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Features */
+
+.features {
+  display: grid;
+  gap: 15px;
+  margin-bottom: 32px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #293548;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.check {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  background: #e4f7ec;
+  color: #16864a;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* App store buttons */
+
+.storeButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+
+.storeButtons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.storeButtons a {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.storeButtons a:hover {
+  transform: translateY(-3px);
+}
+
+.storeBadge {
+  display: block;
+  width: auto;
+  height: 55px;
+  object-fit: contain;
+}
+
+
+.webLink {
+  display: inline-block;
+  color: #e65e00;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.webLink:hover {
+  text-decoration: underline;
+}
+
+/* Right video */
+
+.visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.videoWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 520px;
+  padding: 14px;
+}
+
+.video {
+  display: block;
+  width: 100%;
+  max-height: 580px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 14px;
+}
+
+.videoCaption {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  color: #667085;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.liveDot {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #20b26b;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .appSection {
+    padding: 75px 24px;
+  }
+
+  .container {
+    gap: 35px;
+  }
+
+  .heading {
+    font-size: 38px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .appSection {
+    padding: 60px 20px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .content {
+    max-width: 100%;
+  }
+
+  .heading {
+    font-size: 35px;
+    letter-spacing: -1px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .features {
+    gap: 13px;
+  }
+
+  .feature {
+    font-size: 14px;
+  }
+
+  .videoWrapper {
+    max-width: 450px;
+    padding: 10px;
+    border-radius: 18px;
+  }
+
+  .video {
+    max-height: 480px;
+  }
+
+  .videoCaption {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .storeButtons {
+    gap: 12px;
+  }
+
+  .storeBadge {
+    height: 48px;
+  }
+}
